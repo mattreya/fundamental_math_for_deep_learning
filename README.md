@@ -20,3 +20,5 @@ Each subject is further divided into modules. Each module contains:
 2.  Read the lessons in the `lessons` directory.
 3.  Once you have completed the lessons, go to the `tests` directory and try to solve the problems.
 4.  If you have any questions or need more lessons, you can ask me.
+
+**NOTE!** This is intended to be a barebones course where you interact with the bot of your choice. Have the bot explain to you the symbols and how the examples actually work. Once you understand the concept; SAVE the concepts in a new notes.md file with the date that you completed the task.
